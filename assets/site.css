@@ -168,6 +168,10 @@ body { position: relative; }
 .facts { display: flex; flex-wrap: wrap; gap: 4px 22px; color: var(--soft); font-size: 16px; }
 .hero .acts { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
 .end .facts { justify-content: center; color: rgba(244,237,230,.8); }
+/* the plain-text CV for applicant tracking systems: a small link under the end band's buttons, a plain button on Record */
+.ats { display: inline-flex; align-items: center; gap: 8px; }
+.end .ats { min-height: 44px; color: rgba(244,237,230,.9); font-size: 17px; font-weight: 500; text-underline-offset: 4px; }
+.end .ats:hover { color: var(--ink-hi); }
 
 /* footer */
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-top: 26px; padding-bottom: calc(34px + env(safe-area-inset-bottom)); color: var(--dim); font-size: 15px; }
