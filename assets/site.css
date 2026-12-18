@@ -1,11 +1,11 @@
 /* Portfolio: "Dusk" (redesigned 30 Nov 2026), drawn from the background photo (an empty meeting room at sunset).
-   Espresso page, slate-blue greys for secondary text, apricot only on things you can click.
+   Espresso page, slate-blue greys for secondary text, terracotta (from the graduation hood in the headshot, 18 Dec 2026) only on things you can click.
    Bricolage Grotesque headings, Hanken Grotesk body. Springs, press to 0.97, transforms only, all off for reduced motion. */
 @view-transition { navigation: auto; }
 :root {
   --bg: #16120f; --bg-2: #201b17; --hover: #1d1814; --line: #2a2e34; --line-soft: #221d19;
   --ink: #f4ede6; --ink-hi: #f6efe8; --body-soft: #c9d0d8; --soft: #b9c2cc; --dim: #8e99a5;
-  --accent: #ebb58c; --accent-hi: #f3c6a3; --on-accent: #2a1a10;
+  --accent: #ee8f66; --accent-hi: #f5a888; --on-accent: #2a140c;
   --display: "Bricolage Grotesque", system-ui, sans-serif; --body: "Hanken Grotesk", system-ui, sans-serif;
   --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
   --shadow: 0 1px 1px rgba(0,0,0,.2), 0 6px 14px rgba(0,0,0,.18), 0 20px 40px rgba(0,0,0,.18);
@@ -51,7 +51,7 @@ body { position: relative; }
 .top nav a.link[aria-current="page"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 8px; text-decoration-thickness: 2px; }
 .top .btn { margin-left: 8px; }
 
-/* buttons: filled apricot for the main action, an outline for the rest */
+/* buttons: filled terracotta for the main action, an outline for the rest */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: 44px; padding: 0 20px; border-radius: 12px;
   font: 600 18px/1 var(--body); white-space: nowrap; text-decoration: none; color: var(--ink); box-shadow: inset 0 0 0 1.5px rgba(244,237,230,.55);
   transition: transform .3s var(--spring), background-color .2s ease; touch-action: manipulation; }
@@ -396,7 +396,7 @@ details.code .file { padding: 10px 24px; color: var(--dim); font: 13px var(--mon
   @view-transition { navigation: none; }
 }
 
-/* Results as pills, coloured by grade (2 Dec 2026). Not apricot: that's for things you can click. */
+/* Results as pills, coloured by grade (2 Dec 2026). Not terracotta: that's for things you can click. */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .grade { display: inline-flex; align-items: baseline; gap: 6px; padding: 5px 12px; border-radius: 999px; font-weight: 700;
   font-size: 15px; line-height: 1.2; color: #1d1712; white-space: nowrap; }
